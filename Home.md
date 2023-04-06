@@ -1,4 +1,4 @@
-<h1 style="border-style: solid; border-color:white; border-width:5px;">Welcome to the Uprooted wiki!</h1>
+<h1 ">Welcome to the Uprooted wiki!</h1>
 
 <div style="border-style: solid; border-color:white; border-width:5px;">
 <h2> <a href='https://github.com/kjoseph8/Uprooted/wiki/March-25-to-April-6:-Pitching-our-Game!'>March 25 to April 6</a></h2>
