@@ -47,6 +47,7 @@ Ruby made some rock designs as barriers in the map making it more interesting.
 ![Rock Design](https://user-images.githubusercontent.com/126983939/230368171-ed570967-9d64-444d-b9c0-92d5f5321895.jpg)
 
 Ruby also developed the root designs more.
+
 ![3  Root Designs](https://user-images.githubusercontent.com/126983939/230368549-dfb6f0de-477d-47bd-8e87-c6b96d6d6c0d.jpg)
 
 Alex and Kevin also put together a planning document that would house our discussions, feedback, and card redesigns. The [planning document](https://docs.google.com/document/d/10AaHiYHFvIpHFU39KpGiiS-mAHNEcVNGSBDO46hT5rM/edit) worked extremely well to keep everyone on the same page in our development process. If you click on it, be ready for a whole lot of chaotic brain dumps. You've been warned. :)
