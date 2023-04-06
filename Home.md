@@ -7,7 +7,7 @@
 
 <table><tr><td>
     <h2> <a href='https://github.com/kjoseph8/Uprooted/wiki/March-11-to-March-24:-Playtest-2'>March 11 to March 24</a></h2>
-<a href='https://github.com/kjoseph8/Uprooted/wiki/March-25-to-April-6:-Pitching-our-Game!'>
+<a href='https://github.com/kjoseph8/Uprooted/wiki/March-11-to-March-24:-Playtest-2'>
 
 <img width="300" height="300"  alt="Screen Shot 2023-04-06 at 1 09 20 PM" src="https://user-images.githubusercontent.com/27960792/230460482-901972be-488d-422b-8ef0-8bb24ba84732.png">
 
@@ -17,17 +17,17 @@
 
 <table><tr><td>
     <h2> <a href='https://github.com/kjoseph8/Uprooted/wiki/March-2-to-March-10:-Editing-MVP-Feedback'>March 2 to March 10</a></h2>
-<a href='https://github.com/kjoseph8/Uprooted/wiki/March-25-to-April-6:-Pitching-our-Game!'><img width="300" height="300"  alt="Screen Shot 2023-04-06 at 1 15 37 PM" src="https://user-images.githubusercontent.com/27960792/230462248-647b44d8-d9e6-4ec9-99b5-ec92371e3f86.png"></a>
+<a href='https://github.com/kjoseph8/Uprooted/wiki/March-2-to-March-10:-Editing-MVP-Feedback'><img width="300" height="300"  alt="Screen Shot 2023-04-06 at 1 15 37 PM" src="https://user-images.githubusercontent.com/27960792/230462248-647b44d8-d9e6-4ec9-99b5-ec92371e3f86.png"></a>
 </td></tr></table>
 
 <table><tr><td>
     <h2> <a href='https://github.com/kjoseph8/Uprooted/wiki/Feb-16-to-March-1:-The-Road-to-our-MVP'>Feb 16 to March 1</a></h2>
-<a href='https://github.com/kjoseph8/Uprooted/wiki/March-25-to-April-6:-Pitching-our-Game!'><img width="300" height="300"  alt="Screen Shot 2023-04-06 at 1 09 57 PM" src="https://user-images.githubusercontent.com/27960792/230460603-5e574dd3-9631-4c87-a206-4d95bb6f950a.png"></a>
+<a href='https://github.com/kjoseph8/Uprooted/wiki/Feb-16-to-March-1:-The-Road-to-our-MVP'><img width="300" height="300"  alt="Screen Shot 2023-04-06 at 1 09 57 PM" src="https://user-images.githubusercontent.com/27960792/230460603-5e574dd3-9631-4c87-a206-4d95bb6f950a.png"></a>
 </td></tr></table>
 
 <table><tr><td>
     <h2> <a href='https://github.com/kjoseph8/Uprooted/wiki/Feb-9-to-Feb-16:-Three-Game-Proposals'>Feb 9 to Feb 16</a></h2>
-<a href='https://github.com/kjoseph8/Uprooted/wiki/March-25-to-April-6:-Pitching-our-Game!'><img width="300" height="300"  alt="Screen Shot 2023-04-06 at 1 14 37 PM" src="https://user-images.githubusercontent.com/27960792/230461518-cfa04129-2ea4-4ef3-b406-4c49c1d6f3f6.png"></a>
+<a href='https://github.com/kjoseph8/Uprooted/wiki/Feb-9-to-Feb-16:-Three-Game-Proposals'><img width="300" height="300"  alt="Screen Shot 2023-04-06 at 1 14 37 PM" src="https://user-images.githubusercontent.com/27960792/230461518-cfa04129-2ea4-4ef3-b406-4c49c1d6f3f6.png"></a>
 </td></tr></table>
 
 
