@@ -23,8 +23,9 @@
 
 <table><tr><td>
     <h2> <a href='https://github.com/kjoseph8/Uprooted/wiki/Feb-9-to-Feb-16:-Three-Game-Proposals'>Feb 9 to Feb 16</a></h2>
-<a href='https://github.com/kjoseph8/Uprooted/wiki/March-25-to-April-6:-Pitching-our-Game!'><img width="300" height="300" alt="Screen Shot 2023-04-06 at 12 46 53 PM" src="https://user-images.githubusercontent.com/27960792/230456324-9a56de8b-85a4-4590-b991-dd4b70502236.png"></a>
+<a href='https://github.com/kjoseph8/Uprooted/wiki/March-25-to-April-6:-Pitching-our-Game!'><img width="905" alt="Screen Shot 2023-04-06 at 1 14 37 PM" src="https://user-images.githubusercontent.com/27960792/230461518-cfa04129-2ea4-4ef3-b406-4c49c1d6f3f6.png"></a>
 </td></tr></table>
+
 
 
 
