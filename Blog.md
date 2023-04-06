@@ -1,1 +1,0 @@
-[Blog](https://gamerbadger.blogspot.com/)
