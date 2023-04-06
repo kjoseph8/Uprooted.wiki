@@ -52,6 +52,10 @@ Alex:
 * _Designer_: Design document detailing game rules and components. In our case, this also includes cards for the game. 
 * _UI/UX_: Creation of a prototype of game UI and screens. Document showing changes to make to game UI/UX based on user feedback and play testing. 
 
+Ruby:
+* _Artist_: Pixel art sprites and tiles, unique pixel font, simple animations
+* _Level Designer_: Three distinct game maps
+
 Catherine:
 * _Producer_: Keep the blog updated. Schedule and organize meetings. Keeping the game design process running from a feasibility side.
 * _Sound Designer_: Creation of sound effects and in-game music to better serve the overall game.
