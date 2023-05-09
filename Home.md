@@ -2,7 +2,7 @@
 
 <table><tr><td>
     <h2> <a href='https://github.com/kjoseph8/Uprooted/wiki/April-7-to-April-20:-Fine-Tuning-and-Playtest-3'>April 7 to April 20</a></h2>
-<a href='https://github.com/kjoseph8/Uprooted/wiki/April-7-to-April-20:-Fine-Tuning-and-Playtest-3'><img width="300" height="300" alt="Screen Shot 2023-04-06 at 12 46 53 PM" src="https://user-images.githubusercontent.com/126983939/237003390-75ef127c-9e7b-4666-9a0b-42a09102b482.png"></a>
+<a href='https://github.com/kjoseph8/Uprooted/wiki/April-7-to-April-20:-Fine-Tuning-and-Playtest-3'><img width="300" height="200" alt="Screen Shot 2023-04-06 at 12 46 53 PM" src="https://user-images.githubusercontent.com/126983939/237003390-75ef127c-9e7b-4666-9a0b-42a09102b482.png"></a>
 </td></tr></table>
 
 <table><tr><td>
@@ -14,7 +14,7 @@
     <h2> <a href='https://github.com/kjoseph8/Uprooted/wiki/March-11-to-March-24:-Playtest-2'>March 11 to March 24</a></h2>
 <a href='https://github.com/kjoseph8/Uprooted/wiki/March-11-to-March-24:-Playtest-2'>
 
-<img width="300" height="300"  alt="Screen Shot 2023-04-06 at 1 09 20 PM" src="https://user-images.githubusercontent.com/27960792/230460482-901972be-488d-422b-8ef0-8bb24ba84732.png">
+<img width="300" height="270"  alt="Screen Shot 2023-04-06 at 1 09 20 PM" src="https://user-images.githubusercontent.com/27960792/230460482-901972be-488d-422b-8ef0-8bb24ba84732.png">
 
 </a>
 </td></tr></table>
