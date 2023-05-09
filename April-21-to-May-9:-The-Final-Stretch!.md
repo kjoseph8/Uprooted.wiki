@@ -45,7 +45,7 @@ Our presentation included:
 * An introduction to the team, the overall design timeline, and **each person’s design processes** (everyone designed their own slide which worked well to show their mindset and process).
 * A look forward into other things we wished to implement beyond Curric 432 such as a **Mushroom Class** and **Artifacts**.
 
-We and all the other teams presented our project and our updated playable build in class. It was a **wonderful celebration of everyone’s games** that they had put their heart into. I don’t know what the future of _Uprooted_ is beyond our humble beginnings in Curric 432. However, I will say that it was an absolute joy to work with the talented individuals of Quadforce. If you have read this far, I hope that you take the time to enjoy your time in the world of _Uprooted_. I know we certainly did.
+We and all the other teams presented our project and our updated playable build in class. It was a **wonderful celebration of everyone’s games** that they had put their heart into. I don’t know what the future of _Uprooted_ is beyond our humble beginnings in Curric 432. However, I will say that it was an absolute joy to work with the talented individuals of Quadforce: Ruby, Alex, and Kevin. And hey, if you have read this far, I hope that you take the opportunity to enjoy your time in the world of _Uprooted_. I know we certainly did.
 
 Sincerely,
 
