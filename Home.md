@@ -1,4 +1,4 @@
-<h1>Welcome to the Uprooted wiki!</h1>
+<h1>Welcome to our _Uprooted_ game development blog!</h1>
 
 <table><tr><td>
     <h2> <a href='https://github.com/kjoseph8/Uprooted/wiki/April-21-to-May-9:-The-Final-Stretch!'>April 21 to May 9</a></h2>
